@@ -1,0 +1,11 @@
+[project]
+name = "modified-bert"
+version = "0.1.0"
+description = "FHE-friendly BERT with division-free CGF softmax, fine-tuned on GLUE/MRPC"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "datasets>=5.0.0",
+    "torch>=2.12.1",
+    "transformers>=5.12.1",
+]
